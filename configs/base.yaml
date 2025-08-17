@@ -1,0 +1,8 @@
+site:
+  name: baltic1
+  lat: 54.6139
+  lon: 12.6667
+  hub_height_m: 90
+  capacity_mw: 48.3
+runtime:
+  timezone: Europe/Berlin
